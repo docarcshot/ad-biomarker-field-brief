@@ -1,12 +1,12 @@
 {
-  "reviewedThrough": "2026-11-27",
-  "newItemsQualified": 1,
-  "nextScheduledReview": "2026-11-29",
-  "lastSuccessfulRun": "2026-11-27T14:47:36Z",
+  "reviewedThrough": "2026-11-29",
+  "newItemsQualified": 0,
+  "nextScheduledReview": "2026-12-01",
+  "lastSuccessfulRun": "2026-11-29T14:55:27Z",
   "workflowState": "on-schedule",
   "historicalCompleteThrough": "2026-09-04",
   "coverageAuditComplete": true,
-  "message": "1 new item qualified",
+  "message": "No new items met the inclusion threshold",
   "failure": null,
   "reviewLog": [
     {
@@ -218,6 +218,13 @@
       "outcome": "success",
       "qualified": 1,
       "note": "All 21 source categories were checked. One prospective core Biomarkers item qualified: a peer-reviewed Bio-Hermes-001 sequential workflow combining digital cognitive triage, plasma p-tau217/Aβ42/40, and reflex amyloid PET. One previously held November 18 JAMA implementation report was added as historical criteria-repair after its full numerical results became publicly accessible; it is excluded from the email count. No additional qualifying PET, assay, guideline, trial, registry-only, regulatory, authorization, coverage, access, or secondary-management development was found."
+    },
+    {
+      "reviewedThrough": "2026-11-29",
+      "completedAt": "2026-11-29T14:55:27Z",
+      "outcome": "success",
+      "qualified": 0,
+      "note": "All 21 source categories were checked. No prospective or historical development met the inclusion threshold. A November 29 Molecular Psychiatry cross-sectional digital-cognition and NULISA proteomics study was screened but excluded as exploratory association and classification work without an independent amyloid-PET or CSF reference standard, validated implementation thresholds, or demonstrated clinical utility. No qualifying PET, fluid-biomarker implementation, assay, guideline, trial, registry-only, regulatory, authorization, coverage, access, or practice-changing secondary-management development was found."
     }
   ]
 }
