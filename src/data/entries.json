@@ -8127,5 +8127,186 @@
     "historical": true,
     "resultType": "results",
     "corrections": []
+  },
+  {
+    "id": "doi-10-1002-dad2-70509",
+    "slug": "plasma-intermediate-pet-csf-concordance",
+    "title": "PET and CSF disagreed in one in six plasma-intermediate cases",
+    "bottomLine": "Among 321 cognitively impaired participants, amyloid PET and CSF agreed in 92.2% overall but disagreed in 6 of 35 (17.1%) participants in a cohort-derived intermediate Lumipulse plasma p-tau217/Aβ42 range; with the FDA-cleared cutoffs, discordance was similar at 12 of 76 (15.8%).",
+    "dateAdded": "2026-12-01",
+    "sourceDate": "2026-11-28",
+    "evidenceSource": "Peer-reviewed cross-sectional biomarker-concordance study newly indexed after the November 29 review",
+    "topics": [
+      "Biomarkers"
+    ],
+    "modalities": [
+      "Blood",
+      "CSF",
+      "Amyloid PET"
+    ],
+    "biomarkers": [
+      "p-tau217",
+      "Aβ42",
+      "p-tau217/Aβ42",
+      "Amyloid"
+    ],
+    "clinicalUses": [
+      "Biological confirmation",
+      "Discordance",
+      "Interpretation",
+      "Implementation"
+    ],
+    "studyType": "Cross-sectional analysis of two longitudinal observational cohorts",
+    "assays": [
+      "Lumipulse G pTau217/Aβ42 Plasma Ratio",
+      "Elecsys CSF p-tau181/Aβ42",
+      "Lumipulse CSF Aβ42/Aβ40"
+    ],
+    "platforms": [
+      "Lumipulse G1200",
+      "Elecsys",
+      "Amyloid PET"
+    ],
+    "organizations": [
+      "Translational Biomarkers in Aging and Dementia",
+      "Alzheimer's Disease Neuroimaging Initiative",
+      "McGill University",
+      "Fujirebio"
+    ],
+    "platformRelevance": "The study directly tests the clinical assumption that PET and CSF are interchangeable reflex tests after an intermediate result from the FDA-cleared Lumipulse plasma ratio. The main analysis used cohort-derived thresholds, while a prespecified sensitivity analysis used the cleared thresholds and found similar discordance.",
+    "regulatoryStatus": "The Lumipulse plasma p-tau217/Aβ42 ratio and the CSF assays used in the study are FDA cleared for their intended diagnostic uses. This observational study does not change an authorized cutoff, intended use, availability, guideline recommendation, or coverage policy.",
+    "relevance": "Practice-relevant",
+    "brief30": "A three-range blood-testing pathway sends intermediate results to PET or CSF, but this study shows that the two confirmatory routes do not always give the same answer in the gray zone. Approximately one in six intermediate cases was classified differently by PET and CSF under either cohort-derived or FDA-cleared plasma cutoffs. The finding supports explicit counseling and follow-up for discordant results; it does not establish which modality is biologically correct or whether one improves outcomes.",
+    "studyDesign": "Cross-sectional analysis of 154 TRIAD and 167 ADNI participants with mild cognitive impairment or dementia who had plasma p-tau217/Aβ42, amyloid PET, and CSF measurements within six months. The primary three-range thresholds were derived against PET to target about 95% sensitivity and specificity; analyses were repeated with the FDA-cleared negative cutoff of 0.00370 and positive cutoff of 0.00738.",
+    "keyResults": [
+      "Of 321 participants, 35 (11.0%) were intermediate by cohort-derived plasma thresholds; 15/35 (42.9%) were PET-negative/CSF-negative, 14/35 (40.0%) PET-positive/CSF-positive, 2/35 (5.71%) CSF-positive/PET-negative, and 4/35 (11.4%) CSF-negative/PET-positive.",
+      "Overall PET-CSF agreement was 92.2%; agreement fell to 82.9% in the intermediate group versus 93.4% in non-intermediate participants (discordance 17.1% vs 6.6%; p=0.02).",
+      "Using FDA-cleared plasma cutoffs, 76/321 (23.7%) were intermediate and PET-CSF agreement was 84.2%; 12/76 (15.8%) were discordant.",
+      "For determinate results under FDA-cleared cutoffs, plasma classification had 99.5% sensitivity and 73.8% specificity versus amyloid PET, and 100% sensitivity and 67.6% specificity versus CSF."
+    ],
+    "whatChanged": "The study directly evaluated PET-CSF interchangeability in the population for whom a three-range plasma pathway specifically recommends confirmatory testing, quantifying a persistent discordance rate near 16%-17%.",
+    "evidenceStrength": "Moderate clinical-validity and implementation evidence from two well-characterized cohorts with concurrent blood, PET, and CSF measurements and sensitivity analyses using FDA-cleared cutoffs. It remains cross-sectional, the primary thresholds were cohort-derived, and neither PET nor CSF can be assumed to be an infallible reference in discordant cases.",
+    "clinicalSignificance": "A confirmatory PET or CSF result after an intermediate plasma ratio may not completely resolve amyloid-status uncertainty. Discordant classifications should be interpreted with clinical context, timing, assay and imaging methods, and—when decisions are consequential—follow-up rather than automatic substitution of one modality for the other.",
+    "fieldRelevance": "Directly relevant to three-range workflows, gray-zone counseling, blood-CSF-PET discordance, anti-amyloid eligibility discussions, and the limits of treating confirmatory modalities as interchangeable.",
+    "questions": [
+      {
+        "q": "Are PET and CSF interchangeable after an intermediate plasma result?",
+        "a": "Not completely. They disagreed in about one in six intermediate cases under both cohort-derived and FDA-cleared plasma cutoffs."
+      },
+      {
+        "q": "Does the study show which confirmatory test is correct?",
+        "a": "No. It measured concordance and did not establish a biological gold standard or compare longitudinal predictive utility."
+      },
+      {
+        "q": "Should the study's cohort-derived cutoffs replace the cleared cutoffs?",
+        "a": "No. The cohort-derived thresholds were used for analysis, not proposed as transferable clinical cutoffs; the cleared-cutoff sensitivity analysis is the more relevant robustness check."
+      }
+    ],
+    "limitations": [
+      "Cross-sectional observational design",
+      "Primary thresholds derived within the study cohorts",
+      "Only 35 participants in the primary intermediate group",
+      "Different PET tracers and CSF ratios across TRIAD and ADNI",
+      "No longitudinal adjudication of discordant cases",
+      "No prospective decision-impact or patient-outcome evaluation"
+    ],
+    "accessRelevance": "The study does not change reimbursement or availability. It highlights that access to only one confirmatory modality may affect classification in a minority of plasma-intermediate patients.",
+    "primarySource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815940/",
+    "doi": "10.1002/dad2.70509",
+    "identifier": "DOI:10.1002/dad2.70509; PMID:43107211; PMCID:PMC13815940",
+    "supportingSources": [
+      {
+        "label": "PubMed record",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43107211/"
+      }
+    ],
+    "citation": "Trudel L, Therriault J, Macedo AC, et al. Concordance of plasma p-tau217/Aβ42 with CSF biomarkers and amyloid-PET within and outside the confirmatory testing range. Alzheimers Dement (Amst). Published November 28, 2026. doi:10.1002/dad2.70509.",
+    "historical": false,
+    "resultType": "results",
+    "corrections": []
+  },
+  {
+    "id": "aetna-cpb-0071-revision-2026-07-28",
+    "slug": "aetna-pet-coverage-2026",
+    "title": "Aetna expands coverage for Alzheimer diagnostic and treatment-monitoring PET",
+    "bottomLine": "Aetna's July 28 policy revision made amyloid PET, selected tau and FDG PET, and defined serial amyloid-PET monitoring medically necessary in specified Alzheimer disease scenarios, including follow-up at about 6, 12, and 18 months for donanemab and at about 18 months for lecanemab.",
+    "dateAdded": "2026-12-01",
+    "sourceDate": "2026-07-28",
+    "evidenceSource": "Private-payer medical clinical policy bulletin and dated revision record; historical core-field coverage-gap repair",
+    "topics": [
+      "Biomarkers"
+    ],
+    "modalities": [
+      "Amyloid PET",
+      "Tau PET",
+      "FDG PET"
+    ],
+    "biomarkers": [
+      "Amyloid PET",
+      "Tau PET",
+      "Glucose metabolism"
+    ],
+    "clinicalUses": [
+      "Biological confirmation",
+      "Treatment monitoring",
+      "Imaging interpretation",
+      "Coverage and access"
+    ],
+    "studyType": "Commercial-payer coverage policy revision",
+    "assays": [],
+    "platforms": [],
+    "organizations": [
+      "Aetna"
+    ],
+    "platformRelevance": "The policy addresses clinically approved amyloid and tau PET tracers plus FDG PET as an imaging platform for diagnosis, differential diagnosis, treatment eligibility, and serial treatment-response assessment. Coverage remains indication- and plan-specific.",
+    "regulatoryStatus": "Aetna coverage policy revised July 28, 2026. It is not an FDA authorization, Medicare determination, or clinical-practice guideline; member benefit documents, plan terms, and medical-necessity review remain controlling.",
+    "relevance": "Practice-relevant",
+    "brief30": "The revision is a material access change because it moves multiple Alzheimer imaging uses into Aetna's medically necessary category, including diagnostic amyloid PET, selected tau and FDG PET, and serial amyloid PET for treatment monitoring. The specified monitoring intervals are payer coverage criteria rather than a universal clinical recommendation, and coverage remains member- and plan-specific.",
+    "studyDesign": "Review of Aetna Clinical Policy Bulletin 0071 and its dated July 28, 2026 revision record. The bulletin defines covered neurologic PET uses and links eligibility to clinical uncertainty, anti-amyloid treatment evaluation, and whether results are expected to affect management.",
+    "keyResults": [
+      "Amyloid PET is considered medically necessary for MCI or dementia with suspected Alzheimer disease when atypical features, early onset, equivocal CSF, or persistent uncertainty make confirmation clinically relevant, and for biomarker confirmation before FDA-approved amyloid-targeting treatment.",
+      "For donanemab, the policy describes follow-up amyloid PET at approximately 6, 12, and 18 months to document amyloid reduction and inform continuation or completion decisions.",
+      "For lecanemab, the policy describes follow-up amyloid PET at approximately 18 months, with additional imaging every 12-18 months when continued treatment is planned and the result is expected to change management.",
+      "Tau PET is considered medically necessary in selected atypical suspected-AD cases after alternative causes and structural imaging are addressed; FDG PET is covered for specified MCI and dementia differential-diagnosis scenarios."
+    ],
+    "whatChanged": "Aetna's revision record explicitly added medically necessary Alzheimer diagnostic PET indications and serial amyloid-PET monitoring for FDA-approved anti-amyloid therapies.",
+    "evidenceStrength": "High for the existence, date, and content of Aetna's published policy; it does not establish clinical effectiveness, universal benefit design, or agreement with other payers. The latest October 26 review changed unrelated oncologic and inflammatory indications rather than the Alzheimer provisions.",
+    "clinicalSignificance": "For affected Aetna members, the policy can support authorization requests for diagnostic PET and selected serial amyloid PET when documentation matches the stated criteria. Clinicians should distinguish payer-defined imaging intervals from drug labeling and professional guidance.",
+    "fieldRelevance": "Directly relevant to PET access, prior authorization, treatment-monitoring workflows, and the separation of regulatory authorization, clinical guidance, and coverage.",
+    "questions": [
+      {
+        "q": "Does this guarantee payment for every Aetna member?",
+        "a": "No. The bulletin defines medical-necessity positions, but the member's plan documents, exclusions, network rules, and authorization process control payment."
+      },
+      {
+        "q": "Are the serial PET intervals an FDA requirement?",
+        "a": "No. They are payer coverage criteria in this bulletin and should be documented separately from prescribing information and clinical guidance."
+      },
+      {
+        "q": "Did the October 26 review change the Alzheimer PET provisions?",
+        "a": "The dated October revision record describes unrelated PET indications; the Alzheimer expansion is documented in the July 28 revision."
+      }
+    ],
+    "limitations": [
+      "Commercial-payer policy rather than clinical trial or guideline",
+      "Member-specific benefit documents supersede the general bulletin",
+      "Prior authorization and management-impact requirements still apply",
+      "Policy does not quantify approval rates or patient out-of-pocket costs",
+      "Other payers may use different diagnostic and monitoring criteria"
+    ],
+    "accessRelevance": "High for affected Aetna plans. The revision broadens covered PET use for diagnosis and treatment monitoring but does not establish Medicare policy, universal commercial coverage, or guaranteed payment.",
+    "primarySource": "https://www.aetna.com/cpb/medical/data/1_99/0071.html",
+    "doi": null,
+    "identifier": "Aetna CPB 0071 revision:2026-07-28",
+    "supportingSources": [
+      {
+        "label": "Aetna July 28 revision record",
+        "url": "https://www.aetna.com/cpb/medical/data/disclaimer/review/1_99/0071_83.html"
+      }
+    ],
+    "citation": "Aetna. Clinical Policy Bulletin 0071: Positron Emission Tomography (PET). Alzheimer-related neurologic indications revised July 28, 2026.",
+    "historical": true,
+    "resultType": "regulatory",
+    "corrections": []
   }
 ]

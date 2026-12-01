@@ -1,12 +1,12 @@
 {
-  "reviewedThrough": "2026-11-29",
-  "newItemsQualified": 0,
-  "nextScheduledReview": "2026-12-01",
-  "lastSuccessfulRun": "2026-11-29T14:55:27Z",
+  "reviewedThrough": "2026-12-01",
+  "newItemsQualified": 1,
+  "nextScheduledReview": "2026-12-03",
+  "lastSuccessfulRun": "2026-12-01T14:39:45Z",
   "workflowState": "on-schedule",
   "historicalCompleteThrough": "2026-09-04",
   "coverageAuditComplete": true,
-  "message": "No new items met the inclusion threshold",
+  "message": "1 new item qualified",
   "failure": null,
   "reviewLog": [
     {
@@ -225,6 +225,13 @@
       "outcome": "success",
       "qualified": 0,
       "note": "All 21 source categories were checked. No prospective or historical development met the inclusion threshold. A November 29 Molecular Psychiatry cross-sectional digital-cognition and NULISA proteomics study was screened but excluded as exploratory association and classification work without an independent amyloid-PET or CSF reference standard, validated implementation thresholds, or demonstrated clinical utility. No qualifying PET, fluid-biomarker implementation, assay, guideline, trial, registry-only, regulatory, authorization, coverage, access, or practice-changing secondary-management development was found."
+    },
+    {
+      "reviewedThrough": "2026-12-01",
+      "completedAt": "2026-12-01T14:39:45Z",
+      "outcome": "success",
+      "qualified": 1,
+      "note": "All 21 source categories were checked. One prospective core Biomarkers item qualified after new indexing: a November 28 TRIAD/ADNI study found PET-CSF discordance in approximately one in six plasma p-tau217/Aβ42 intermediate cases under both cohort-derived and FDA-cleared cutoffs. One historical core access gap was repaired with Aetna's July 28 coverage expansion for specified diagnostic amyloid, tau, and FDG PET and serial amyloid-PET treatment monitoring; the backfill is excluded from the prospective email count. No additional qualifying assay, guideline, clinical-trial, registry-only, regulatory, authorization, coverage, conference, or practice-changing secondary-management development was found."
     }
   ]
 }
