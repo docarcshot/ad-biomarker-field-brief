@@ -1,12 +1,12 @@
 {
-  "reviewedThrough": "2026-12-01",
-  "newItemsQualified": 1,
-  "nextScheduledReview": "2026-12-03",
-  "lastSuccessfulRun": "2026-12-01T14:39:45Z",
+  "reviewedThrough": "2026-12-03",
+  "newItemsQualified": 2,
+  "nextScheduledReview": "2026-12-05",
+  "lastSuccessfulRun": "2026-12-03T15:00:00Z",
   "workflowState": "on-schedule",
   "historicalCompleteThrough": "2026-09-04",
   "coverageAuditComplete": true,
-  "message": "1 new item qualified",
+  "message": "2 new items qualified",
   "failure": null,
   "reviewLog": [
     {
@@ -232,6 +232,13 @@
       "outcome": "success",
       "qualified": 1,
       "note": "All 21 source categories were checked. One prospective core Biomarkers item qualified after new indexing: a November 28 TRIAD/ADNI study found PET-CSF discordance in approximately one in six plasma p-tau217/Aβ42 intermediate cases under both cohort-derived and FDA-cleared cutoffs. One historical core access gap was repaired with Aetna's July 28 coverage expansion for specified diagnostic amyloid, tau, and FDG PET and serial amyloid-PET treatment monitoring; the backfill is excluded from the prospective email count. No additional qualifying assay, guideline, clinical-trial, registry-only, regulatory, authorization, coverage, conference, or practice-changing secondary-management development was found."
+    },
+    {
+      "reviewedThrough": "2026-12-03",
+      "completedAt": "2026-12-03T15:00:00Z",
+      "outcome": "success",
+      "qualified": 2,
+      "note": "All 21 source categories were checked. Two prospective reports qualified: a core Biomarkers study showing that the amyloid-PET Centiloid reference threshold associated with highest p-tau217 discrimination differed between cognitively impaired and unimpaired participants across five platforms, and a practice-relevant Management report characterizing real-world lecanemab ARIA in 468 patients. One earlier core biomarker gap was repaired with a six-clinic study of constrained p-tau217 gray-zone strategies; it is a source-date-accurate historical backfill and excluded from the email count. The November 16 threshold-transferability paper was screened and deduplicated against its existing stable DOI brief. No additional qualifying guideline, clinical-trial, registry-only, regulatory, authorization, coverage, access, conference, WHO, Cochrane, or practice-changing secondary-management development was found."
     }
   ]
 }

@@ -8308,5 +8308,255 @@
     "historical": true,
     "resultType": "regulatory",
     "corrections": []
+  },
+  {
+    "id": "doi-10-1007-s00259-026-08255-w",
+    "slug": "cognitive-stage-adapted-pet-thresholds-ptau217",
+    "title": "The PET reference threshold changed p-tau217 performance by cognitive stage",
+    "bottomLine": "Across 2,359 K-ROAD and ADNI participants measured on five p-tau217 platforms, discrimination in cognitively impaired participants peaked when amyloid PET positivity was defined at 20 Centiloids (AUC 0.936–0.962), whereas performance in cognitively unimpaired participants generally peaked at 25–30 Centiloids (AUC 0.841–0.953).",
+    "dateAdded": "2026-12-03",
+    "sourceDate": "2026-12-02",
+    "evidenceSource": "Peer-reviewed multicenter cross-sectional biomarker and PET-methods study",
+    "topics": [
+      "Biomarkers"
+    ],
+    "modalities": [
+      "Blood",
+      "Amyloid PET"
+    ],
+    "biomarkers": [
+      "p-tau217",
+      "Aβ42/40",
+      "Amyloid"
+    ],
+    "clinicalUses": [
+      "Interpretation",
+      "Biological confirmation",
+      "Sequential testing",
+      "Treatment eligibility"
+    ],
+    "studyType": "Multicenter cross-sectional diagnostic-classification study",
+    "assays": [
+      "Roche Elecsys p-tau217",
+      "UGOT Simoa p-tau217",
+      "Lilly MSD p-tau217",
+      "C2N percent p-tau217",
+      "Fujirebio Lumipulse p-tau217"
+    ],
+    "platforms": [
+      "Elecsys",
+      "Simoa",
+      "Meso Scale Discovery",
+      "IP-LC-MS/MS",
+      "Lumipulse",
+      "Amyloid PET Centiloid"
+    ],
+    "organizations": [
+      "Korea-Registries to Overcome Dementia and Accelerate Dementia Research",
+      "Alzheimer's Disease Neuroimaging Initiative"
+    ],
+    "platformRelevance": "The study compared five p-tau217 measurement approaches against amyloid PET definitions of 20, 25, and 30 Centiloids. Assays were not fully crossed between cohorts, so the consistent stage-related pattern does not establish numerical interchangeability or a universal cross-platform cutoff.",
+    "regulatoryStatus": "This observational study does not authorize a new plasma or PET cutoff, change an assay intended use, establish coverage, or create a guideline recommendation. The study-derived stage-adapted approach requires external validation before clinical adoption.",
+    "relevance": "Practice-relevant",
+    "brief30": "The apparent diagnostic performance of plasma p-tau217 depended on how amyloid PET positivity was defined and on cognitive stage. A 20-Centiloid reference produced the highest discrimination in cognitively impaired participants, whereas 25–30 Centiloids generally performed better in cognitively unimpaired participants. The result argues against treating the PET reference threshold as context-free, but the post hoc thresholds are not ready to replace validated assay labeling or clinical guidance.",
+    "studyDesign": "Cross-sectional analysis of 1,679 K-ROAD and 680 ADNI participants. Five p-tau217 platforms were evaluated separately against amyloid PET positivity at 20, 25, and 30 Centiloids in cognitively impaired and cognitively unimpaired groups. Single-cutoff, p-tau217 plus Aβ42/40, and 90%-sensitivity/90%-specificity double-cutoff strategies were compared, with an exploratory cost-consequence analysis.",
+    "keyResults": [
+      "In cognitively impaired participants, p-tau217 AUCs were 0.923–0.962 across platforms and thresholds and consistently peaked at 20 Centiloids; the abstract reports 0.936–0.962 at the 20-Centiloid reference.",
+      "In cognitively unimpaired participants, AUCs ranged from 0.841 to 0.953 and generally peaked at 25 or 30 Centiloids; Roche Elecsys and UGOT Simoa maintained AUCs of 0.942–0.953.",
+      "Adding Aβ42/40 did not significantly improve AUC in cognitively impaired participants (DeLong p=0.174–0.998), although model fit improved for four assays; gains were more frequent in cognitively unimpaired participants.",
+      "Double-cutoff strategies projected confirmatory PET for 2.0%–9.7% of cognitively impaired participants and 1.7%–37.8% of cognitively unimpaired participants; cutoff inversion made the strategy inapplicable for several high-performing assay-threshold combinations."
+    ],
+    "whatChanged": "The study showed across multiple platforms that the amyloid-PET reference definition used to evaluate a blood test may need to account for cognitive stage, and that double-cutoff workflows can add little or become mathematically inapplicable when assay separation is already high.",
+    "evidenceStrength": "Strong clinical-validity and methods evidence from two large cohorts, five platforms, standardized Centiloid definitions, within-cohort comparisons, and optimism correction. Clinical utility remains unproven because thresholds were optimized post hoc, platforms were not fully crossed between cohorts, and the cost analysis was exploratory.",
+    "clinicalSignificance": "When validating or interpreting a p-tau217 workflow, laboratories and clinicians should document the intended population and PET reference threshold. A single Centiloid definition may not yield the same classification trade-offs in cognitively impaired and unimpaired populations.",
+    "fieldRelevance": "Directly relevant to amyloid-PET threshold selection, blood-PET concordance, cross-platform comparison, gray-zone design, reflex imaging burden, and treatment-eligibility workflows.",
+    "questions": [
+      {
+        "q": "Should clinical laboratories now use stage-specific p-tau217 cutoffs?",
+        "a": "Not yet. The study supports the concept but used post hoc, assay-specific optimization and calls for external validation."
+      },
+      {
+        "q": "Did adding Aβ42/40 improve performance?",
+        "a": "It added little discrimination in cognitively impaired participants and more often improved performance in cognitively unimpaired participants, with assay- and threshold-specific trade-offs."
+      },
+      {
+        "q": "Are the five assay platforms interchangeable?",
+        "a": "No. They were not all measured in the same participants, and absolute values and cutoffs were not harmonized."
+      }
+    ],
+    "limitations": [
+      "Cross-sectional observational design",
+      "Post hoc, study-derived cutoffs without external validation",
+      "Assays not fully crossed between cohorts",
+      "Cohort, ancestry, preanalytical and platform effects partly confounded",
+      "Exploratory rather than formal cost-effectiveness analysis",
+      "No prospective decision-impact or patient-outcome testing"
+    ],
+    "accessRelevance": "The findings may help design more efficient blood-first and reflex-PET pathways, but they do not change test availability, payer coverage, authorized cutoffs, or current treatment-access requirements.",
+    "primarySource": "https://link.springer.com/article/10.1007/s00259-026-08255-w",
+    "doi": "10.1007/s00259-026-08255-w",
+    "identifier": "DOI:10.1007/s00259-026-08255-w; PMID:43120171",
+    "citation": "Chun M, Kim Y, Kang H, et al. Cognitive stage-adapted amyloid PET thresholds for plasma p-Tau217 testing. Eur J Nucl Med Mol Imaging. Published December 2, 2026. doi:10.1007/s00259-026-08255-w.",
+    "historical": false,
+    "resultType": "results",
+    "corrections": []
+  },
+  {
+    "id": "doi-10-1093-brain-awag267",
+    "slug": "lecanemab-real-world-aria-risk",
+    "title": "Real-world lecanemab ARIA affected one quarter; symptoms were uncommon",
+    "bottomLine": "In 468 Mass General Brigham patients treated with lecanemab, 25.2% developed ARIA, including 22.4% with ARIA-H and 12.2% with ARIA-E; 4.7% were symptomatic, and all but one symptomatic event was mild.",
+    "dateAdded": "2026-12-03",
+    "sourceDate": "2026-12-02",
+    "evidenceSource": "Peer-reviewed retrospective real-world treatment-safety cohort",
+    "topics": [
+      "Management"
+    ],
+    "modalities": [
+      "MRI"
+    ],
+    "biomarkers": [],
+    "clinicalUses": [
+      "Treatment safety",
+      "ARIA monitoring",
+      "Risk stratification"
+    ],
+    "studyType": "Retrospective real-world cohort study",
+    "assays": [],
+    "platforms": [
+      "3-T MRI"
+    ],
+    "organizations": [
+      "Mass General Brigham Alzheimer Therapeutics Program"
+    ],
+    "platformRelevance": "The study used a standardized 3-T MRI surveillance protocol with GRE and FLAIR; SWI was variably available, so formal microhemorrhage analyses were based on GRE for consistency.",
+    "regulatoryStatus": "The report does not change lecanemab labeling, MRI schedules, eligibility criteria, or professional guidance. Its sodium, chloride, and blood-pressure predictors are observational and should not be treated as validated treatment thresholds.",
+    "relevance": "Practice-relevant",
+    "brief30": "This large academic-program cohort adds real-world detail to lecanemab safety: ARIA was common on surveillance MRI but symptomatic ARIA was uncommon and usually mild. APOE ε4 and baseline microhemorrhages remained important, while diastolic blood pressure and high-normal sodium and chloride emerged as possible modifiable ARIA-E predictors. The new factors are hypothesis-generating, not yet label- or guideline-based monitoring rules.",
+    "studyDesign": "Retrospective analysis of 468 patients with early Alzheimer disease who completed at least 90 days of lecanemab and at least one surveillance MRI between September 2023 and November 2025. ARIA incidence, localization, timing, severity and resolution were characterized, and baseline clinical, laboratory and biomarker predictors were tested with Cox models and data-driven cutoffs.",
+    "keyResults": [
+      "ARIA occurred in 118/468 patients (25.2%): ARIA-H in 105 (22.4%), ARIA-E in 57 (12.2%), and both in 44 of 118 ARIA cases (37.3%).",
+      "Symptomatic ARIA occurred in 22/468 patients (4.7%); all but one symptomatic event was mild. ARIA-E resolved in a mean of 75.6 days, while ARIA-H was typically mild and persistent.",
+      "Independent ARIA-H predictors were APOE ε4 carriage (HR 1.95, 95% CI 1.25–3.06), lower CSF Aβ42 (HR 0.998 per pg/mL, 95% CI 0.997–0.999), and baseline microhemorrhage count (HR 1.45 per additional lesion, 95% CI 1.00–2.09).",
+      "Independent ARIA-E predictors were APOE ε4 carriage (HR 1.46, 95% CI 1.15–1.85), diastolic blood pressure (HR 1.026 per mmHg, 95% CI 1.013–1.040), serum chloride (HR 1.100 per mmol/L, 95% CI 1.054–1.148), and serum sodium (HR 1.069 per mmol/L, 95% CI 1.025–1.115)."
+    ],
+    "whatChanged": "The report provides the largest detailed single-program real-world lecanemab ARIA characterization in the reviewed window and identifies potentially modifiable ARIA-E correlates beyond established APOE and baseline MRI risk factors.",
+    "evidenceStrength": "Moderate real-world safety evidence from a large consecutively treated academic cohort with standardized surveillance and multivariable modeling. Causal inference and transportability are limited by retrospective design, single-system referral, missing biomarker data, multiple exploratory predictors, and lack of external validation.",
+    "clinicalSignificance": "The findings support careful baseline MRI and APOE-informed counseling and may motivate attention to blood pressure and electrolyte abnormalities, but they do not justify changing labeled MRI schedules or withholding treatment solely on the new observational thresholds.",
+    "fieldRelevance": "Directly relevant to anti-amyloid treatment counseling, ARIA risk assessment, MRI surveillance, and interpretation of real-world safety outside pivotal trials.",
+    "questions": [
+      {
+        "q": "Was real-world ARIA more frequent than in CLARITY AD?",
+        "a": "ARIA-E was similar at 12.2% versus 12.6% in CLARITY AD, while ARIA-H was higher at 22.4% versus 17.3%; cross-study comparisons are limited by monitoring and population differences."
+      },
+      {
+        "q": "Should sodium or chloride now determine eligibility?",
+        "a": "No. These were exploratory observational predictors and require external and prospective validation."
+      },
+      {
+        "q": "Does a 4.7% symptomatic rate mean routine MRI can be reduced?",
+        "a": "No. Most ARIA was detected by surveillance imaging, and the study did not test a reduced-monitoring strategy."
+      }
+    ],
+    "limitations": [
+      "Retrospective single-health-system cohort",
+      "Academic tertiary-program referral and treatment selection",
+      "Incomplete CSF and other predictor data",
+      "Exploratory data-driven thresholds and multiple comparisons",
+      "SWI not uniform across all scans",
+      "No external validation or causal test of modifying blood pressure or electrolytes"
+    ],
+    "accessRelevance": "The study does not change coverage or access. Its risk estimates may improve counseling and program planning, but formal eligibility and monitoring remain governed by labeling, guidance, and local protocols.",
+    "primarySource": "https://academic.oup.com/brain/advance-article/doi/10.1093/brain/awag267/9070974",
+    "doi": "10.1093/brain/awag267",
+    "identifier": "DOI:10.1093/brain/awag267",
+    "citation": "Rezaii N, Dickson JR, Ford JN, et al. Real-world characterization of amyloid-related imaging abnormalities in lecanemab treatment. Brain. Published December 2, 2026. doi:10.1093/brain/awag267.",
+    "historical": false,
+    "resultType": "results",
+    "corrections": []
+  },
+  {
+    "id": "doi-10-1002-dad2-70544",
+    "slug": "spanish-ptau217-gray-zone-strategies",
+    "title": "A constrained gray zone reduced indeterminate p-tau217 results to 20%",
+    "bottomLine": "In 909 patients from six Spanish memory clinics, a prespecified Lumipulse p-tau217 gray-zone strategy using 0.190 and 0.352 pg/mL cutoffs limited intermediate results to about 20% while preserving 95.2%–97.7% specificity and 96.1%–98.3% positive predictive value.",
+    "dateAdded": "2026-12-03",
+    "sourceDate": "2026-11-25",
+    "evidenceSource": "Peer-reviewed multicenter retrospective diagnostic study; historical core-field gap repair",
+    "topics": [
+      "Biomarkers"
+    ],
+    "modalities": [
+      "Blood",
+      "CSF"
+    ],
+    "biomarkers": [
+      "p-tau217",
+      "Aβ42/40",
+      "Amyloid"
+    ],
+    "clinicalUses": [
+      "Biological confirmation",
+      "Gray-zone design",
+      "Sequential testing",
+      "Implementation"
+    ],
+    "studyType": "Multicenter retrospective training-validation diagnostic study",
+    "assays": [
+      "Lumipulse G plasma p-tau217",
+      "CSF Aβ42/Aβ40"
+    ],
+    "platforms": [
+      "Lumipulse G"
+    ],
+    "organizations": [
+      "Spanish Society of Laboratory Medicine Neurology Commission",
+      "Six Spanish memory clinics"
+    ],
+    "platformRelevance": "All plasma measurements used a fully automated Lumipulse G platform, but the proposed cutoffs were derived from Spanish specialty-care data and are not interchangeable with the FDA-cleared Lumipulse p-tau217/Aβ42 ratio categories.",
+    "regulatoryStatus": "The 0.190/0.352-pg/mL gray-zone thresholds are study-derived and not authorized labeling. The study does not change FDA or European authorization, availability, guideline endorsement, or coverage.",
+    "relevance": "Practice-relevant",
+    "brief30": "Conventional dual thresholds targeting at least 95% sensitivity and specificity left nearly two in five patients indeterminate. Constraining the gray zone to 20% preserved strong rule-in performance but accepted lower sensitivity and negative predictive value. This is a practical workload trade-off, not proof that unresolved cases can be ignored or that the thresholds transfer outside the tested platform and specialty-care setting.",
+    "studyDesign": "Retrospective study of 909 patients with suspected Alzheimer disease from six Spanish memory clinics. CSF Aβ42/Aβ40 defined amyloid status. Participants were randomly divided into a 636-person training cohort and 273-person validation cohort; single Youden, dual 95%-target, 25%-gray-zone and 20%-gray-zone strategies were derived only in training and applied unchanged in validation.",
+    "keyResults": [
+      "Plasma p-tau217 AUC was 0.915 (95% CI 0.891–0.934) in training and 0.924 (0.890–0.960) in validation, with no significant difference between cohorts.",
+      "A single Youden cutoff produced sensitivity and specificity of about 85%; dual thresholds targeting at least 95% sensitivity and specificity left about 38% of patients in the gray zone.",
+      "The 20%-gray-zone strategy used 0.190 and 0.352 pg/mL and kept approximately 20% intermediate while producing 95.2%–97.7% specificity and 96.1%–98.3% positive predictive value across cohorts.",
+      "With the constrained 20% gray zone, sensitivity was 81.9%–84.2% and negative predictive value was 78.6%–80.0%; expanding the gray zone to 25% improved performance by no more than 1.6 percentage points."
+    ],
+    "whatChanged": "The study quantified the operational trade-off between a high-certainty dual-threshold design and a deliberately constrained gray zone, validating the latter in a held-out multicenter cohort.",
+    "evidenceStrength": "Moderate clinical-validity and implementation evidence from a large multicenter cohort with training-validation separation and unchanged validation thresholds. Generalizability is limited by retrospective specialty-care sampling, one platform, CSF rather than PET reference, and absence of prospective clinical-utility outcomes.",
+    "clinicalSignificance": "Programs can reduce reflex-test volume by accepting a lower-sensitivity constrained gray zone, but the trade-off must be explicit and aligned with the intended use; negative results under this strategy are less definitive than rule-in results.",
+    "fieldRelevance": "Directly relevant to gray-zone sizing, predictive values, confirmatory-test capacity, automated platform implementation, and the consequences of choosing workload-constrained rather than sensitivity/specificity-targeted thresholds.",
+    "questions": [
+      {
+        "q": "Is a 20% gray zone always preferable?",
+        "a": "No. It reduces confirmatory-test burden but lowers sensitivity and negative predictive value; the choice depends on intended use and consequences of missed amyloid positivity."
+      },
+      {
+        "q": "Were the thresholds independently validated?",
+        "a": "They were held out from a random validation subset within the same multicenter dataset, not externally validated in another country or platform."
+      },
+      {
+        "q": "Can these cutoffs be substituted for FDA-cleared ratio categories?",
+        "a": "No. This study measured standalone p-tau217 and its research cutoffs are distinct from the cleared p-tau217/Aβ42 ratio."
+      }
+    ],
+    "limitations": [
+      "Retrospective specialty-care cohorts",
+      "Internal rather than external validation",
+      "Single plasma platform",
+      "CSF Aβ42/Aβ40 reference without universal PET confirmation",
+      "Predictive values depend on the study prevalence",
+      "No prospective decision-impact, cost, access or patient-outcome evaluation"
+    ],
+    "accessRelevance": "The constrained strategy may reduce demand for CSF or PET confirmation, but it does not change coverage, authorized cutoffs, or availability and may shift the burden toward false-negative classifications.",
+    "primarySource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13798142/",
+    "doi": "10.1002/dad2.70544",
+    "identifier": "DOI:10.1002/dad2.70544; PMID:43095463; PMCID:PMC13798142",
+    "citation": "Martínez-Yriarte JM, Villalba-Martín R, Tortosa-Carreres J, et al. Optimization of plasma p-tau217 diagnostic performance using gray-zone strategies: A multicenter real-world study in Spanish clinical cohorts. Alzheimers Dement (Amst). Published November 25, 2026. doi:10.1002/dad2.70544.",
+    "historical": true,
+    "resultType": "results",
+    "corrections": []
   }
 ]
