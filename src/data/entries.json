@@ -8558,5 +8558,86 @@
     "historical": true,
     "resultType": "results",
     "corrections": []
+  },
+  {
+    "id": "doi-10-1111-jgs-70844",
+    "slug": "scitad-escitalopram-falls",
+    "title": "Escitalopram doubled falls in an Alzheimer agitation trial analysis",
+    "bottomLine": "In a secondary analysis of 173 randomized S-CitAD participants, 28/84 (33.3%) assigned to escitalopram experienced at least one fall over 12 weeks versus 13/89 (14.6%) assigned to placebo (OR 2.92, p=0.004).",
+    "dateAdded": "2026-12-05",
+    "sourceDate": "2026-12-02",
+    "evidenceSource": "Peer-reviewed secondary exploratory safety analysis of a randomized clinical trial; historical management gap repair",
+    "topics": [
+      "Management"
+    ],
+    "modalities": [],
+    "biomarkers": [],
+    "clinicalUses": [
+      "Neuropsychiatric management",
+      "Medication safety",
+      "Fall-risk assessment"
+    ],
+    "studyType": "Secondary exploratory analysis of a multicenter randomized placebo-controlled trial",
+    "assays": [],
+    "platforms": [],
+    "platformRelevance": null,
+    "organizations": [
+      "S-CitAD Study Group",
+      "JHSPH Center for Clinical Trials"
+    ],
+    "regulatoryStatus": "The analysis does not change escitalopram labeling, create an Alzheimer agitation indication, establish a guideline recommendation, or change coverage. Escitalopram is not approved specifically for agitation due to Alzheimer disease.",
+    "relevance": "Practice-relevant",
+    "brief30": "Falls accumulated during 12 weeks of escitalopram exposure and remained more likely after adjustment for age, sex, cognition, agitation, gait speed, QTc prolongation, sodium, and concomitant drugs. The analysis strengthens a clinically important safety concern because falls were prospectively collected within a randomized trial, but it was exploratory, was not powered for falls, and does not establish whether a lower dose or a specific monitoring strategy mitigates risk.",
+    "studyDesign": "Secondary analysis of S-CitAD, a 27-center randomized, double-blind trial in the United States and Canada. After a three-week structured psychosocial-intervention run-in, 173 community-dwelling adults aged at least 50 years with probable Alzheimer disease and clinically significant agitation were randomized to escitalopram, up to 15 mg daily, or placebo for 12 weeks. Falls were prospectively captured at regular study visits and analyzed with logistic regression.",
+    "keyResults": [
+      "At least one fall occurred in 28/84 escitalopram participants (33.3%) and 13/89 placebo participants (14.6%; p=0.004).",
+      "The groups had 36 versus 19 total falls (p=0.01); reported rates were 1.45 versus 0.612 falls per person-year (p=0.02).",
+      "The unadjusted odds ratio for any fall with escitalopram was 2.92 (p=0.004), and the association remained statistically significant across separate adjustments for age, sex, BMI, cognition, agitation, gait speed, QTc prolongation, sodium, and concomitant psychotropic or Alzheimer medications.",
+      "Seven escitalopram-treated participants with QTc prolongation experienced falls versus none in the placebo group, but exploratory analyses did not identify a single factor that explained the excess risk."
+    ],
+    "whatChanged": "A prospectively monitored randomized dataset now quantifies the fall signal associated with escitalopram in Alzheimer agitation, adding drug-specific safety evidence to the previously negative primary efficacy result and broader SSRI fall-risk literature.",
+    "evidenceStrength": "Moderate safety evidence because treatment assignment was randomized and falls were collected prospectively. Confidence is limited by the secondary exploratory design, lack of power for fall outcomes, three-week recall intervals, multiple adjustment models, and absence of a replicated mitigation strategy.",
+    "clinicalSignificance": "When considering escitalopram for agitation in Alzheimer disease, clinicians should weigh the lack of demonstrated primary efficacy against a clinically meaningful fall signal and incorporate individualized fall-risk review and monitoring. The study does not establish a safe dose, mandate ECG testing, or support a new indication.",
+    "fieldRelevance": "Relevant to symptomatic and neuropsychiatric management, medication counseling, adverse-event surveillance, and the distinction between randomized safety observations and formal prescribing guidance.",
+    "questions": [
+      {
+        "q": "Does this report show that escitalopram improves agitation?",
+        "a": "No. It is a secondary safety analysis, and the previously reported primary S-CitAD outcome did not support efficacy over placebo."
+      },
+      {
+        "q": "How large was the fall signal?",
+        "a": "One in three escitalopram participants fell versus about one in seven placebo participants over 12 weeks; the unadjusted odds ratio was 2.92."
+      },
+      {
+        "q": "Should the report be tagged Clinical Trials?",
+        "a": "No. The report reanalyzes trial data for an exploratory safety question rather than reporting the trial's primary prospective efficacy result."
+      }
+    ],
+    "limitations": [
+      "Secondary exploratory analysis not powered for fall outcomes",
+      "Falls were reported at three-week intervals and may be undercounted",
+      "Medical comorbidity, anticholinergic burden, and orthostatic medications were not fully addressed",
+      "Multiple separate adjusted models without a prespecified causal mediation analysis",
+      "No dose-response comparison or validated mitigation strategy",
+      "Community-dwelling trial participants may not represent frailer or institutionalized populations"
+    ],
+    "accessRelevance": "The report does not change authorization, availability, coverage, or access. Its practical consequence is safer off-label prescribing and counseling rather than a new treatment pathway.",
+    "primarySource": "https://doi.org/10.1111/jgs.70844",
+    "doi": "10.1111/jgs.70844",
+    "identifier": "DOI:10.1111/jgs.70844; PMID:43126695; NCT03108846",
+    "supportingSources": [
+      {
+        "label": "PubMed record",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43126695/"
+      },
+      {
+        "label": "ClinicalTrials.gov record",
+        "url": "https://clinicaltrials.gov/study/NCT03108846"
+      }
+    ],
+    "citation": "Burhan AM, Olivia G, Baksh SN, et al. The Odds and Correlates of Falls in Escitalopram Treated Patients With Agitation due to Alzheimer Disease in the S-CitAD Study. J Am Geriatr Soc. Published online December 2, 2026. doi:10.1111/jgs.70844.",
+    "historical": true,
+    "resultType": "results",
+    "corrections": []
   }
 ]

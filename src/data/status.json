@@ -1,12 +1,12 @@
 {
-  "reviewedThrough": "2026-12-03",
-  "newItemsQualified": 2,
-  "nextScheduledReview": "2026-12-05",
-  "lastSuccessfulRun": "2026-12-03T15:00:00Z",
+  "reviewedThrough": "2026-12-05",
+  "newItemsQualified": 0,
+  "nextScheduledReview": "2026-12-07",
+  "lastSuccessfulRun": "2026-12-05T15:00:31Z",
   "workflowState": "on-schedule",
   "historicalCompleteThrough": "2026-09-04",
   "coverageAuditComplete": true,
-  "message": "2 new items qualified",
+  "message": "No new prospective items met the inclusion threshold; one historical Management gap was repaired",
   "failure": null,
   "reviewLog": [
     {
@@ -239,6 +239,13 @@
       "outcome": "success",
       "qualified": 2,
       "note": "All 21 source categories were checked. Two prospective reports qualified: a core Biomarkers study showing that the amyloid-PET Centiloid reference threshold associated with highest p-tau217 discrimination differed between cognitively impaired and unimpaired participants across five platforms, and a practice-relevant Management report characterizing real-world lecanemab ARIA in 468 patients. One earlier core biomarker gap was repaired with a six-clinic study of constrained p-tau217 gray-zone strategies; it is a source-date-accurate historical backfill and excluded from the email count. The November 16 threshold-transferability paper was screened and deduplicated against its existing stable DOI brief. No additional qualifying guideline, clinical-trial, registry-only, regulatory, authorization, coverage, access, conference, WHO, Cochrane, or practice-changing secondary-management development was found."
+    },
+    {
+      "reviewedThrough": "2026-12-05",
+      "completedAt": "2026-12-05T15:00:31Z",
+      "outcome": "success",
+      "qualified": 0,
+      "note": "All 21 source categories were checked. No newly source-dated December 4-5 core biomarker/PET, guideline, clinical-trial, registry-only, regulatory, authorization, coverage, access, conference, WHO, Cochrane, or practice-changing secondary-management development met threshold. A newly indexed December 2 secondary S-CitAD safety analysis was added as a source-date-accurate historical Management gap: falls occurred in 33.3% with escitalopram versus 14.6% with placebo over 12 weeks (OR 2.92, p=0.004). It is not tagged Clinical Trials because it is a secondary exploratory analysis rather than the primary prospective trial report, and it is excluded from the prospective email count. A December 4 preclinical tau-PET tracer comparison, animal exercise/mitophagy studies, routine trial-record changes, and exploratory EHR or risk-association reports were screened but excluded."
     }
   ]
 }
